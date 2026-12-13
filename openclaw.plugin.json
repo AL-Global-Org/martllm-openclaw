@@ -1,0 +1,151 @@
+{
+  "id": "martllm",
+  "name": "MartLLM",
+  "description": "One MartLLM balance for chat models, pictures, videos and music: Claude, DeepSeek, Seedance, Kling, Veo, Nano Banana, Suno and more.",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "providers": [
+    "martllm"
+  ],
+  "providerNames": {
+    "martllm": "MartLLM"
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "martllm",
+        "envVars": [
+          "MARTLLM_API_KEY"
+        ]
+      }
+    ]
+  },
+  "providerAuthChoices": [
+    {
+      "provider": "martllm",
+      "method": "browser",
+      "choiceId": "martllm-browser",
+      "choiceLabel": "MartLLM (sign in in the browser)",
+      "choiceHint": "No key to copy: sign in and press Approve",
+      "groupId": "martllm",
+      "groupLabel": "MartLLM",
+      "groupHint": "Chat, pictures, videos and music on one balance"
+    },
+    {
+      "provider": "martllm",
+      "method": "api-key",
+      "choiceId": "martllm-api-key",
+      "choiceLabel": "MartLLM API key",
+      "choiceHint": "A key from martllm.com/dashboard/keys",
+      "groupId": "martllm",
+      "groupLabel": "MartLLM",
+      "groupHint": "Chat, pictures, videos and music on one balance",
+      "optionKey": "martllmApiKey",
+      "cliFlag": "--martllm-api-key",
+      "cliOption": "--martllm-api-key <key>",
+      "cliDescription": "MartLLM API key"
+    }
+  ],
+  "contracts": {
+    "imageGenerationProviders": [
+      "martllm"
+    ],
+    "videoGenerationProviders": [
+      "martllm"
+    ],
+    "musicGenerationProviders": [
+      "martllm"
+    ],
+    "tools": [
+      "martllm_account"
+    ]
+  },
+  "mcpServers": {
+    "martllm": {
+      "transport": "streamable-http",
+      "url": "https://api.martllm.com/mcp/connect",
+      "auth": "oauth",
+      "oauth": {
+        "scope": "mcp"
+      },
+      "description": "Your MartLLM account: balance, prices, pictures, videos, music, your library and brand kits. Sign in once; it bills your MartLLM balance."
+    },
+    "martllm-prices": {
+      "transport": "streamable-http",
+      "url": "https://api.martllm.com/mcp/public",
+      "description": "MartLLM prices without an account: list models, read one model's options, and price a request. Nothing is made or charged."
+    }
+  },
+  "skills": [
+    "./skills"
+  ],
+  "recommendedPrompts": [
+    "Make a 5-second video of a red fox running through fresh snow",
+    "What would an 8-second Veo 3.1 clip cost on MartLLM? Don't start it.",
+    "Make 2 product photos of a perfume bottle on a beach at sunset"
+  ],
+  "activation": {
+    "onStartup": false,
+    "onProviders": [
+      "martllm"
+    ],
+    "onCapabilities": [
+      "provider"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "maxCostUsd": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "The most one picture, video or song may cost, in US dollars. Anything priced above it is refused before it starts. Every request is already capped at the price quoted for it."
+      }
+    }
+  },
+  "uiHints": {
+    "maxCostUsd": {
+      "label": "Most one picture, video or song may cost (US dollars)",
+      "placeholder": "0.50"
+    }
+  },
+  "imageGenerationProviderMetadata": {
+    "martllm": {
+      "configSignals": [
+        {
+          "rootPath": "plugins.entries.martllm",
+          "required": [
+            "enabled"
+          ]
+        }
+      ]
+    }
+  },
+  "videoGenerationProviderMetadata": {
+    "martllm": {
+      "configSignals": [
+        {
+          "rootPath": "plugins.entries.martllm",
+          "required": [
+            "enabled"
+          ]
+        }
+      ]
+    }
+  },
+  "musicGenerationProviderMetadata": {
+    "martllm": {
+      "configSignals": [
+        {
+          "rootPath": "plugins.entries.martllm",
+          "required": [
+            "enabled"
+          ]
+        }
+      ]
+    }
+  }
+}

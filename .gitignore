@@ -1,0 +1,4 @@
+node_modules/
+*.tgz
+reports/
+.clawhub-validation/

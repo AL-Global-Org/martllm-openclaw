@@ -1,0 +1,79 @@
+{
+  "name": "openclaw-plugin-martllm",
+  "version": "1.0.0",
+  "description": "MartLLM for OpenClaw: chat models, plus pictures, videos and music made by OpenClaw's own image, video and music tools, on one prepaid MartLLM balance.",
+  "type": "module",
+  "license": "MIT",
+  "author": "MartLLM, Inc. <contact@martllm.com> (https://martllm.com)",
+  "homepage": "https://martllm.com/docs/openclaw",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/al-global-tech/martllm-openclaw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/al-global-tech/martllm-openclaw/issues",
+    "email": "contact@martllm.com"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "martllm",
+    "image-generation",
+    "video-generation",
+    "music-generation",
+    "mcp",
+    "seedance",
+    "kling",
+    "veo",
+    "nano-banana"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "skills",
+    "assets",
+    "openclaw.plugin.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node check.mjs",
+    "test": "node check.mjs --offline"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.8.1"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.8.1"
+    },
+    "build": {
+      "openclawVersion": "2026.12.10"
+    },
+    "install": {
+      "clawhubSpec": "clawhub:openclaw-plugin-martllm",
+      "npmSpec": "openclaw-plugin-martllm",
+      "defaultChoice": "clawhub",
+      "minHostVersion": ">=2026.8.1"
+    },
+    "release": {
+      "publishToClawHub": true
+    }
+  }
+}
