@@ -1,7 +1,7 @@
 # MartLLM for OpenClaw
 
 ```
-openclaw plugins install clawhub:openclaw-plugin-martllm
+openclaw plugins install git:github.com/al-global-tech/martllm-openclaw@v1.0.1
 ```
 
 Then ask: "make a 5-second video of a red fox running through fresh snow".
@@ -12,7 +12,7 @@ The first time, press **Approve** in the browser.
 
 ## What happens
 
-- The install line asks you once to allow the plugin, then the running Gateway picks it up. No restart.
+- The install line asks twice (install it, allow what it does: answer `y`), then the running Gateway picks it up. No restart.
   (If no Gateway is running, it starts with the plugin next time.)
 - Already have a MartLLM key on this computer (`MARTLLM_API_KEY`, or `~/.uberllm/key` from MartLLM's
   SKILL.md, `npx martllm init` or another MartLLM plugin)? It is used by itself: no sign-in at all.

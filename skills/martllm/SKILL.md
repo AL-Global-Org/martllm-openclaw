@@ -15,7 +15,7 @@ Prices: https://martllm.com/models. Every request and its cost: https://martllm.
 
 ## 1. Is MartLLM connected?
 
-- With the **MartLLM plugin** (`openclaw plugins install clawhub:openclaw-plugin-martllm`), OpenClaw's own
+- With the **MartLLM plugin** (`openclaw plugins install git:github.com/al-global-tech/martllm-openclaw@v1.0.1`), OpenClaw's own
   `image_generate`, `video_generate` and `music_generate` tools can use MartLLM, and its chat models are in
   the model list as `martllm/<model id>`.
 - A key already on this computer (`MARTLLM_API_KEY`, or `~/.uberllm/key` from MartLLM's other tools) is used

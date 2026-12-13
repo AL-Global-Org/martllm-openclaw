@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-13)
+
+- Install from GitHub until the package is on ClawHub: `openclaw plugins install
+  git:github.com/al-global-tech/martllm-openclaw@v1.0.1` (asks twice: a source outside ClawHub, then what
+  the plugin may do).
+- The skill uses `make_speech` for voice-overs and `upload_link` for a picture on your computer.
+
 ## 1.0.0 (2026-12-13)
 
 First release, for OpenClaw 2026.8.1 and later (built with 2026.12.10).
