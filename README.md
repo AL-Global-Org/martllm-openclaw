@@ -1,7 +1,7 @@
 # MartLLM for OpenClaw
 
 ```
-openclaw plugins install git:github.com/al-global-tech/martllm-openclaw@v1.0.1
+openclaw plugins install clawhub:openclaw-plugin-martllm
 ```
 
 Then ask: "make a 5-second video of a red fox running through fresh snow".

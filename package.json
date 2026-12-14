@@ -1,6 +1,6 @@
 {
   "name": "openclaw-plugin-martllm",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MartLLM for OpenClaw: chat models, plus pictures, videos and music made by OpenClaw's own image, video and music tools, on one prepaid MartLLM balance.",
   "type": "module",
   "license": "MIT",
@@ -8,10 +8,10 @@
   "homepage": "https://martllm.com/docs/openclaw",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/al-global-tech/martllm-openclaw.git"
+    "url": "git+https://github.com/AL-Global-Org/martllm-openclaw.git"
   },
   "bugs": {
-    "url": "https://github.com/al-global-tech/martllm-openclaw/issues",
+    "url": "https://github.com/AL-Global-Org/martllm-openclaw/issues",
     "email": "contact@martllm.com"
   },
   "keywords": [
