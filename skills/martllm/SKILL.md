@@ -96,11 +96,13 @@ Same key, base `https://api.martllm.com`, header `Authorization: Bearer $MARTLLM
 
 - Chat: `POST /v1/chat/completions` (OpenAI-style) or `POST /v1/messages` (Anthropic-style).
 - Picture: `POST /v1/images/generations` (edits: `/v1/images/edits` with `image_url`) →
-  `{"data":[{"url"}], "usage":{"cost_usd"}}`. Download the link with the same header within about 15 minutes.
+  `{"data":[{"url"}], "usage":{"cost_usd"}}`. Download the link within about 15 minutes: send the key header only
+  when the link starts with `https://api.martllm.com/`; any other link is fetched without it.
 - Video and music: `POST /v1/video/generations` or `/v1/music/generations` with header
   `Idempotency-Key: <new UUID>` → `202 {"id","status","poll_url"}`. Check `GET /v1/video/generations/<id>`
-  every 5 seconds until `status` is `succeeded`, `failed`, `canceled` or `expired`; on success download
-  `results[0].url` with the same header (kept about 3 hours). Failed, canceled and expired jobs cost nothing.
+  every 5 seconds (build that address yourself; never send the key to another one) until `status` is
+  `succeeded`, `failed`, `canceled` or `expired`; on success download `results[0].url` the same way (key
+  header only for `https://api.martllm.com/` links; kept about 3 hours). Failed, canceled and expired jobs cost nothing.
 - Price without making anything: add `"validate": true` to the request, or `POST /v1/quote` with the same body.
 - Balance: `GET /v1/balance` → `{"balance_usd","held_usd","available_usd"}`.
 - Model settings: `GET /v1/models/<id>` (no key needed).

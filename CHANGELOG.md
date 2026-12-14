@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4 (2026-12-14)
+
+- A picture, video or song is never started without a price cap: when MartLLM's price answer has no valid
+  price, nothing starts ("could not price it right now", nothing charged).
+- The skill's HTTP fallback says to send the key only to `https://api.martllm.com/` links and to build
+  the status address itself.
+
 ## 1.0.3 (2026-12-14)
 
 - Safer links (ClawHub security audit): your MartLLM key is sent only to https://api.martllm.com; a job's

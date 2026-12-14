@@ -2,7 +2,7 @@
   "id": "martllm",
   "name": "MartLLM",
   "description": "One MartLLM balance for chat models, pictures, videos and music: Claude, DeepSeek, Seedance, Kling, Veo, Nano Banana, Suno and more.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "categories": [
     "media"
   ],
