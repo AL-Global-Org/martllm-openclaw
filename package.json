@@ -1,6 +1,6 @@
 {
   "name": "openclaw-plugin-martllm",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MartLLM for OpenClaw: chat models, plus pictures, videos and music made by OpenClaw's own image, video and music tools, on one prepaid MartLLM balance.",
   "type": "module",
   "license": "MIT",

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3 (2026-12-14)
+
+- Safer links (ClawHub security audit): your MartLLM key is sent only to https://api.martllm.com; a job's
+  status is always checked at MartLLM's own address (a `poll_url` in an answer is not followed); a result
+  link must be https on a public address, every redirect is checked the same way, and the key never goes
+  with it to another site; a result must be a picture, video or sound (1 GB at most).
+
 ## 1.0.2 (2026-12-14)
 
 - On ClawHub: `openclaw plugins install clawhub:openclaw-plugin-martllm`.
