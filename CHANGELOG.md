@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 (2026-12-17)
+
+- Keys that start with `mart_` work as well as keys that start with `ull_`.
+
 ## 1.0.4 (2026-12-14)
 
 - A picture, video or song is never started without a price cap: when MartLLM's price answer has no valid
